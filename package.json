@@ -1,9 +1,0 @@
-{
-  "name": "saas-founder-intelligence",
-  "version": "1.0.0",
-  "description": "SaaS Founder Intelligence Workflow - Daily automated market research",
-  "scripts": {
-    "build": "mkdir -p dist && cp -R index.html public dist/",
-    "dev": "npx serve ."
-  }
-}
